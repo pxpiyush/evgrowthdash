@@ -13,7 +13,7 @@ An interactive dashboard to predict and visualize Electric Vehicle (EV) market g
 
 1.  Clone the repository:
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/pxpiyush/evgrowthdash
     cd ev_market_dashboard
     ```
 
@@ -39,3 +39,4 @@ An interactive dashboard to predict and visualize Electric Vehicle (EV) market g
 ## License
 
 MIT
+
